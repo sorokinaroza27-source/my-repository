@@ -4,12 +4,12 @@ const PLACES = {
     audio: "audio/audio.mp3",
     images: [
       {
-        src: "gallery/церковь.png",
-        alt: "Церковь Николая Чудотворца",
-      },
-      {
         src: "gallery/video_2026-11-25_19-22-58.gif",
         alt: "Демонтаж Церкви",
+      },
+      {
+        src: "gallery/церковь.png",
+        alt: "Церковь Николая Чудотворца",
       },
     ],
     extraGallery: [
@@ -547,7 +547,7 @@ if (Array.isArray(place.images) && place.images.length) {
         return `
           <figure class="place-extra-item">
             <img src="${item.src}" alt="${label}" class="place-extra-img">
-            <figcaption class="place-caption">${label} · Фото взято с Яндекс коллекции </figcaption>
+            <figcaption class="place-caption">${label} · Фото взяты с Яндекс коллекции </figcaption>
           </figure>
         `;
       })
