@@ -1,0 +1,177 @@
+.route-results-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.route-results-hint {
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #5c4982;
+  max-width: 240px;
+  text-align: left;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* --- Блок под картой на странице маршрута --- */
+.route-progress-box {
+  max-width: 520px;
+  margin: 24px auto 40px;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, #f5f0ff 0%, #eefaf3 100%);
+  border: 1.5px solid #d9c8ff;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(124, 92, 191, 0.1);
+}
+
+.route-progress-text {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #4a3570;
+}
+
+.route-results-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #8b68d8 0%, #52b788 100%);
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.route-results-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(107, 78, 179, 0.25);
+}
+
+.route-results-btn:disabled {
+  background: #d8d0e8;
+  color: #7b7191;
+  cursor: not-allowed;
+}
+
+/* --- Страница results.html --- */
+.results-page {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top left, #efe6ff 0%, #f7f4ff 45%, #e8f7ef 100%);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.results-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 32px 28px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid #dfd1ff;
+  border-radius: 26px;
+  text-align: center;
+  box-shadow: 0 18px 40px rgba(103, 74, 168, 0.12);
+}
+
+.results-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #e3f6ec;
+  color: #2d7a56;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.results-title {
+  margin: 0 0 8px;
+  font-size: 28px;
+  color: #3f2b63;
+}
+
+.results-subtitle {
+  margin: 0 0 22px;
+  font-size: 15px;
+  color: #6f5d8f;
+}
+
+.score-pill {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  margin-bottom: 18px;
+  border-radius: 16px;
+  background: #f5effe;
+  border: 1px solid #e2d4ff;
+}
+
+.score-label {
+  color: #533d7a;
+  font-size: 15px;
+}
+
+.score-value {
+  font-size: 20px;
+  color: #2f855a;
+}
+
+.results-note {
+  margin: 0 0 22px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #4f4169;
+}
+
+.btn-download {
+  display: inline-block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 22px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #8b68d8 0%, #48a878 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  box-shadow: 0 10px 20px rgba(111, 82, 184, 0.22);
+  transition: transform 0.2s ease;
+}
+
+.btn-download:hover {
+  transform: translateY(-2px);
+}
+
+.results-locked {
+  padding: 18px;
+  border-radius: 16px;
+  background: #faf6ff;
+  border: 1px dashed #cbb8f5;
+  color: #5c4b7d;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.btn-back {
+  display: inline-block;
+  margin-top: 22px;
+  color: #7656bd;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-back:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Итоги маршрута</title>
+  <link rel="stylesheet" href="results.css" />
+</head>
+<body>
+  <main class="results-page">
+    <section class="results-card">
+      <span class="results-badge">Маршрут завершён</span>
+      <h1 class="results-title" id="resultsTitle">Твои итоги</h1>
+      <p class="results-subtitle" id="resultsSubtitle">Проверяем прогресс...</p>
+
+      <!-- Блок с баллами и скачиванием (скрыт, пока не пройдены все 17 точек) -->
+      <div class="results-success" id="resultsSuccess" hidden>
+        <div class="score-pill">
+          <span class="score-label">Правильных ответов:</span>
+          <strong class="score-value" id="scoreValue">0 из 17</strong>
+        </div>
+
+        <p class="results-note">
+          Отличная работа! Все точки маршрута пройдены — теперь можно скачать сертификат.
+        </p>
+
+        <!-- Укажи в href имя своего файла сертификата -->
+        <a
+          id="downloadCertBtn"
+          class="btn-download"
+          href="gallery/vilya_certificate.jpg"
+          download="Сертификат_Виля.png"
+        >
+          Скачать сертификат
+        </a>
+      </div>
+
+      <!-- Блок-заглушка, если маршрут ещё не пройден до конца -->
+      <div class="results-locked" id="resultsLocked" hidden>
+        <p id="lockedText">
+          Чтобы получить сертификат, сначала ответь на все 17 вопросов маршрута на карте.
+        </p>
+      </div>
+
+      <a href="index.html" class="btn-back">← Вернуться на главную</a>
+    </section>
+  </main>
+
+  <script src="results.js"></script>
+</body>
+</html>
