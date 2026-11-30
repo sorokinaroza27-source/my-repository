@@ -374,5 +374,13 @@ html {
   .route-box {
     width: 100%;
   }
+  .nachalo {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 14px;
+    font-size: clamp(18px, 4.8vw, 24px);
+    list-style: 1.25;
+    box-sizing: border-box;
+  }
 }
 

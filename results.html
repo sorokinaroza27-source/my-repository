@@ -10,10 +10,8 @@
   <main class="results-page">
     <section class="results-card">
       <span class="results-badge">Маршрут завершён</span>
-      <h1 class="results-title" id="resultsTitle">Твои итоги</h1>
+      <h1 class="results-title" id="resultsTitle">Ваши итоги</h1>
       <p class="results-subtitle" id="resultsSubtitle">Проверяем прогресс...</p>
-
-      <!-- Блок с баллами и скачиванием (скрыт, пока не пройдены все 17 точек) -->
       <div class="results-success" id="resultsSuccess" hidden>
         <div class="score-pill">
           <span class="score-label">Правильных ответов:</span>
@@ -21,10 +19,8 @@
         </div>
 
         <p class="results-note">
-          Отличная работа! Все точки маршрута пройдены — теперь можно скачать сертификат.
+          Если хотите улучшить свои результаты, вы можете выбрать другой маршрут, где ещё раз укунётесь в историю посёлка.
         </p>
-
-        <!-- Укажи в href имя своего файла сертификата -->
         <a
           id="downloadCertBtn"
           class="btn-download"
@@ -34,8 +30,6 @@
           Скачать сертификат
         </a>
       </div>
-
-      <!-- Блок-заглушка, если маршрут ещё не пройден до конца -->
       <div class="results-locked" id="resultsLocked" hidden>
         <p id="lockedText">
           Чтобы получить сертификат, сначала ответь на все 17 вопросов маршрута на карте.

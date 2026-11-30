@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Проверяем, что пройдены все 17 вопросов маршрута
   if (pointIds.length > 0 && answeredCount >= total) {
-    subtitleEl.textContent = "Все вопросы пройдены!";
+    subtitleEl.textContent = "Вы прошли маршрут. Ура! Хорошая работа, Вы молодец. Теперь Вы знаете больше о р.п. Виля. Спасибо за прохождение!";
     scoreValueEl.textContent = `${correctCount} из ${total}`;
     successBox.hidden = false;
     lockedBox.hidden = true;
