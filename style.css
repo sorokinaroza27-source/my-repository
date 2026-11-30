@@ -212,8 +212,13 @@ html {
     .cytat {
         white-space: normal;
         width: 74%;
-        font-size: 11px;
+        font-size: 20px;
         line-height: 1.15;
+    }
+
+    .zametka p {
+        font-size: 16px;
+        stroke-width: 1.35cm;
     }
 
     .perehod {
@@ -352,6 +357,14 @@ html {
   font-size: 15px;
 }
 
+.box {
+    display: inline-block;
+    padding-block: 2px 8px;
+    margin-right: 6px;
+    border: 2px solid #28004d;
+    border-radius: 6px;
+
+}
 @media (max-width: 768px) {
   .routes-row {
     flex-direction: column;
