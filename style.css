@@ -136,14 +136,13 @@ html {
 
 .perehod img {
     width: 100%;
-    max-width: 300px;
+    max-width: 329px;
     height: auto;
     object-fit: contain;
     display: block;
 }
 
 .nachat {
-    padding-block: 50px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -157,6 +156,24 @@ html {
     font-weight: 500;
     margin: 0;
     line-height: 1.35;
+}
+
+.zametka {
+    font-size: clamp(13px, 1.8vw, 25px);
+    font-family: "Great Vibes";
+    position: relative;
+}
+.zametka img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.zametka p {
+    position: absolute;
+    top: 35%;
+    left: 11%;
+    right: 10%;
 }
 
 .btn-nachat {
@@ -173,7 +190,6 @@ html {
 }
 
 .author {
-    padding: 20px;
     font-size: clamp(15px, 2vw, 22px);
     font-weight: 600;
     color: #242424;
@@ -181,8 +197,10 @@ html {
     flex-wrap: wrap;
     justify-content: center;
     gap: 24px 60px;
-    border: 2px solid #8d8d8d;
     text-align: center;
+    background-color: var(--vave);
+    width: 100%;
+    box-sizing: border-box;
 }
 
 @media (max-width: 768px) {
@@ -258,11 +276,13 @@ html {
 .nachalo h2 {
     color: #1d0038;
     background-color:#d9ece2 ;
-    padding: 20px;
+    padding-block: 20px;
+    padding-inline: 150px;
     border: 2px solid #530d96;
     border-radius: 10px;
     font-family: "Cormorant Infant", serif;
     font-size: 26px;
+    margin: auto;
 }
 
 .story img {
