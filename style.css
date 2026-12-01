@@ -418,7 +418,7 @@ html {
 .theory-item__media .place-caption {
   margin-top: 4px;
   text-align: center;
-  line-height: 4px;
+  line-height: 1px;
 }
 
 @media (max-width: 768px) {
@@ -446,7 +446,7 @@ html {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  margin-top: -50px;
+  margin-top: -40px;
   margin-bottom: 12px;
 }
 
