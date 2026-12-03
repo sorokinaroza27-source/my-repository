@@ -15,7 +15,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const answeredCount = pointIds.filter((id) => answers[id] !== undefined).length;
   const correctCount = pointIds.filter((id) => answers[id] === true).length;
 
-  // Проверяем, что пройдены все 17 вопросов маршрута
   if (pointIds.length > 0 && answeredCount >= total) {
     subtitleEl.textContent = "Вы прошли маршрут. Ура! Хорошая работа, Вы молодец. Теперь Вы знаете больше о р.п. Виля. Спасибо за прохождение!";
     scoreValueEl.textContent = `${correctCount} из ${total}`;

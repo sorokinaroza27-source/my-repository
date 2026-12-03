@@ -76,12 +76,16 @@ const PLACES = {
     ],
     extraGallery: [
     {
-      src: "dophoto/мемориал1.jpg",
-      alt: "Фото взяты из коллекции Яндекса",
+      src: "dophoto/мемориал3.jpg",
+      alt: "Фото взято из архива школы",
     },
     {
       src: "dophoto/мемориал2.jpg",
-      alt: "",
+      alt: "Фото взято из Яндекс коллекции",
+    },
+    {
+      src: "dophoto/мемориал4.jpg",
+      alt: "Фото взяты из архива школы",
     },
     {
       src: "dophoto/карт.jpg",
@@ -585,7 +589,7 @@ if (Array.isArray(place.images) && place.images.length) {
       const isCorrect = index === place.answer;
       savePlaceResult(id, index, isCorrect);
       const answers = JSON.parse(localStorage.getItem("quiz_answers") || "{}");
-      answers[id] = isCorrect; // true — если ответ верный, false — если неверный
+      answers[id] = isCorrect;
       localStorage.setItem("quiz_answers", JSON.stringify(answers));
       if (isCorrect) {
         btn.classList.add("is-correct");
